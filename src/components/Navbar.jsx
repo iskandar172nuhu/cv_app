@@ -17,8 +17,7 @@ export default function Navbar() {
     <nav className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${scrolled ? "bg-slate-950/90 backdrop-blur-md shadow-lg shadow-black/20" : "bg-transparent"}`}>
       <div className="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
         <span className="text-white font-bold text-lg tracking-tight">
-          <span className="gradient-text">IN</span>
-          <span className="text-white ml-1 font-light">/ DevOps</span>
+          Iskandar <span className="gradient-text">Nuhu</span>
         </span>
 
         {/* Desktop */}

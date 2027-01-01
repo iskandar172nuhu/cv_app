@@ -1,6 +1,6 @@
 import { data } from "../data";
 import profilePic from "../assets/profile_pic.png";
-import { FiMail, FiPhone, FiLinkedin, FiGithub, FiMapPin } from "react-icons/fi";
+import { FiMail, FiLinkedin, FiGithub, FiMapPin } from "react-icons/fi";
 
 export default function Hero() {
   return (

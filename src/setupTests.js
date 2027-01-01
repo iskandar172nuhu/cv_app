@@ -1,4 +1,4 @@
-import '@testing-library/jest-dom';
+import '@testing-library/jest-dom/vitest';
 
 // Provide IntersectionObserver support in the JSDOM test environment.
 class IntersectionObserverMock {
